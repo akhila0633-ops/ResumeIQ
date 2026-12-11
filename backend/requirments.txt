@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+alembic
+python-multipart
+passlib[bcrypt]
+python-jose[cryptography]
+pydantic[email]
+httpx
+python-docx
+PyMuPDF
+pytesseract
+pdf2image
+reportlab
+python-dotenv
+pydantic-settings
