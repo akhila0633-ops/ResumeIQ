@@ -119,7 +119,7 @@ async def upload_resume(file: UploadFile = File(...)):
 
     if not content:
         raise HTTPException(
-            status_code=400,
+          status_code=400,
             detail="Uploaded file is empty"
         )
 
